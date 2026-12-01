@@ -1,0 +1,96 @@
+
+/* ================================= */
+/* CONTATO */
+/* ================================= */
+
+section.contato {
+    padding: 80px 4%;
+}
+
+section.contato form {
+    max-width: 750px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+section.contato form input:not([type="hidden"]),
+section.contato form textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: #111;
+    border: 1px solid #252525;
+    border-radius: 10px;
+    outline: none;
+    color: #fff;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+section.contato form input:focus,
+section.contato form textarea:focus {
+    border-color: #00ff08;
+    box-shadow: 0 0 8px #00ff0833;
+}
+
+section.contato form input::placeholder,
+section.contato form textarea::placeholder {
+    color: #777;
+}
+
+section.contato form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.btn-enviar {
+    text-align: center;
+}
+
+.btn-enviar input[type="submit"] {
+    width: auto;
+    padding: 12px 35px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #00ff08;
+    color: #000;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-enviar input[type="submit"]:hover {
+    box-shadow: 0 0 8px #00ff08;
+    transform: scale(1.05);
+}
+
+/* ================================= */
+/* RESPONSIVIDADE - CELULARES */
+/* ================================= */
+
+@media screen and (max-width: 768px) {
+
+    section.contato {
+        padding: 50px 4%;
+    }
+}
+
+/* ================================= */
+/* RESPONSIVIDADE - CELULARES PEQUENOS */
+/* ================================= */
+
+@media screen and (max-width: 480px) {
+
+    section.contato form input:not([type="hidden"]),
+    section.contato form textarea {
+        font-size: 13px;
+    }
+
+    .btn-enviar input[type="submit"] {
+        width: 100%;
+    }
+}
+
+

@@ -1,0 +1,178 @@
+
+/* CONFIGURAÇÕES DA PÁGINA WIZARD */
+
+.detalhes-wizard {
+    padding: 60px 4%;
+}
+
+.detalhes-wizard .titulo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.conteudo-wizard {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+/* IMAGEM E BOTÃO - LADO ESQUERDO */
+
+.imagem-wizard {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.imagem-wizard img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+/* BOTÃO SAIBA MAIS - GOOGLE MAPS */
+
+.imagem-wizard a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    color: #00ff08;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.imagem-wizard a i {
+    font-size: 18px;
+}
+
+.imagem-wizard a:hover {
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* TEXTO - LADO DIREITO */
+
+.texto-wizard {
+    flex: 1;
+}
+
+.texto-wizard h3 {
+    color: #00ff08;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.texto-wizard p {
+    color: #ccc;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+/* VOLTAR ÀS CAPACITAÇÕES */
+
+.detalhes-wizard .btn-voltar-wizard {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.detalhes-wizard .btn-voltar-wizard a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+
+    color: #00ff08 !important;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.detalhes-wizard .btn-voltar-wizard a i {
+    font-size: 18px;
+}
+
+.detalhes-wizard .btn-voltar-wizard a:hover {
+    color: #fff !important;
+    background: transparent !important;
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVIDADE - TABLETS E CELULARES */
+
+@media screen and (max-width: 768px) {
+
+    .conteudo-wizard {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .imagem-wizard {
+        width: 100%;
+    }
+
+    .imagem-wizard img {
+        max-width: 350px;
+    }
+
+    .texto-wizard {
+        width: 100%;
+    }
+
+    .texto-wizard h3 {
+        font-size: 23px;
+        text-align: center;
+    }
+
+    .texto-wizard p {
+        font-size: 15px;
+    }
+
+}
+
+/* RESPONSIVIDADE - TELAS PEQUENAS */
+
+@media screen and (max-width: 480px) {
+
+    .detalhes-wizard {
+        padding: 40px 5%;
+    }
+
+    .detalhes-wizard .titulo {
+        margin-bottom: 35px;
+    }
+
+    .imagem-wizard img {
+        max-width: 100%;
+    }
+
+    .texto-wizard h3 {
+        font-size: 20px;
+    }
+
+}

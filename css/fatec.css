@@ -1,0 +1,179 @@
+
+/* CONFIGURAÇÕES DA PÁGINA FATEC */
+
+.detalhes-capacitacao {
+    padding: 60px 4%;
+}
+
+.detalhes-capacitacao .titulo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.conteudo-fatec {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+/* IMAGEM E BOTÃO - LADO ESQUERDO */
+
+.imagem-fatec {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.imagem-fatec img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+/* BOTÃO SAIBA MAIS - GOOGLE MAPS */
+
+.imagem-fatec a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    color: #00ff08;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.imagem-fatec a i {
+    font-size: 18px;
+}
+
+.imagem-fatec a:hover {
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* TEXTO - LADO DIREITO */
+
+.texto-fatec {
+    flex: 1;
+}
+
+.texto-fatec h3 {
+    color: #00ff08;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.texto-fatec p {
+    color: #ccc;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+/* VOLTAR ÀS CAPACITAÇÕES */
+
+.detalhes-capacitacao .btn-voltar-capacitacoes {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.detalhes-capacitacao .btn-voltar-capacitacoes a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+
+    color: #00ff08 !important;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.detalhes-capacitacao .btn-voltar-capacitacoes a i {
+    font-size: 18px;
+}
+
+.detalhes-capacitacao .btn-voltar-capacitacoes a:hover {
+    color: #fff !important;
+    background: transparent !important;
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVIDADE - TABLETS E CELULARES */
+
+@media screen and (max-width: 768px) {
+
+    .conteudo-fatec {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .imagem-fatec {
+        width: 100%;
+    }
+
+    .imagem-fatec img {
+        max-width: 350px;
+    }
+
+    .texto-fatec {
+        width: 100%;
+    }
+
+    .texto-fatec h3 {
+        font-size: 23px;
+        text-align: center;
+    }
+
+    .texto-fatec p {
+        font-size: 15px;
+    }
+
+}
+
+/* RESPONSIVIDADE - TELAS PEQUENAS */
+
+@media screen and (max-width: 480px) {
+
+    .detalhes-capacitacao {
+        padding: 40px 5%;
+    }
+
+    .detalhes-capacitacao .titulo {
+        margin-bottom: 35px;
+    }
+
+    .imagem-fatec img {
+        max-width: 100%;
+    }
+
+    .texto-fatec h3 {
+        font-size: 20px;
+    }
+
+}
+

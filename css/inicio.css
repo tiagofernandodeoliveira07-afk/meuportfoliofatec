@@ -1,0 +1,131 @@
+
+/* ================================= */
+/* PÁGINA INICIAL */
+/* ================================= */
+
+section.topo-do-site {
+    padding: 40px 4%;
+}
+
+section.topo-do-site .flex {
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.txt-topo-site {
+    flex: 1;
+    color: #fff;
+}
+
+.txt-topo-site h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.txt-topo-site h1 span {
+    color: #00ff08;
+}
+
+.txt-topo-site p {
+    color: #ccc;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    text-align: justify;
+    max-width: 520px;
+}
+
+.img-topo-site {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 30px;
+}
+
+.img-topo-site img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    animation: flutuar 3s ease-in-out infinite alternate;
+}
+
+/* ================================= */
+/* ANIMAÇÃO */
+/* ================================= */
+
+@keyframes flutuar {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(15px);
+    }
+}
+
+/* ================================= */
+/* RESPONSIVIDADE - TABLETS */
+/* ================================= */
+
+@media screen and (max-width: 1024px) {
+
+    .txt-topo-site h1 {
+        font-size: 34px;
+    }
+
+    .img-topo-site {
+        padding-right: 0;
+    }
+}
+
+/* ================================= */
+/* RESPONSIVIDADE - CELULARES */
+/* ================================= */
+
+@media screen and (max-width: 768px) {
+
+    section.topo-do-site {
+        padding: 35px 4%;
+    }
+
+    section.topo-do-site .flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .txt-topo-site h1 {
+        font-size: 30px;
+    }
+
+    .txt-topo-site p {
+        text-align: center;
+        margin: 15px auto 25px;
+    }
+
+    .img-topo-site {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .img-topo-site img {
+        max-width: 280px;
+    }
+}
+
+/* ================================= */
+/* RESPONSIVIDADE - CELULARES PEQUENOS */
+/* ================================= */
+
+@media screen and (max-width: 480px) {
+
+    .txt-topo-site h1 {
+        font-size: 26px;
+    }
+}
+
