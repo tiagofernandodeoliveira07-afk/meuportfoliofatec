@@ -31,19 +31,16 @@
 
 .video-podcast {
     flex: 1;
-
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-
     gap: 20px;
 }
 
 .video-podcast > i {
     font-size: 120px;
     color: #00ff08;
-
     transition: 0.3s;
 }
 
@@ -60,12 +57,10 @@
     align-items: center;
     justify-content: center;
     gap: 8px;
-
     color: #00ff08;
     font-size: 14px;
     font-weight: 500;
     text-decoration: none;
-
     transition: 0.3s;
 }
 
@@ -116,18 +111,15 @@
     align-items: center;
     justify-content: center;
     gap: 8px;
-
     padding: 0 !important;
     border: none !important;
     border-radius: 0 !important;
     background: transparent !important;
     box-shadow: none !important;
-
     color: #00ff08 !important;
     font-size: 14px;
     font-weight: 500;
     text-decoration: none;
-
     transition: 0.3s;
 }
 
@@ -198,3 +190,4 @@
     }
 
 }
+
