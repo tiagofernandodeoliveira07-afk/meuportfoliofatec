@@ -1,0 +1,439 @@
+
+/* ================================= */
+/* ESTILO GERAL */
+/* ================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #000;
+    min-height: 100vh;
+    color: #fff;
+}
+
+.interface {
+    max-width: 1280px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.flex {
+    display: flex;
+}
+
+/* ================================= */
+/* LOGO */
+/* ================================= */
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 110px;
+    height: auto;
+    max-height: 80px;
+    display: block;
+    object-fit: contain;
+}
+
+/* ================================= */
+/* CABEÇALHO E MENU */
+/* ================================= */
+
+header {
+    padding: 40px 4%;
+}
+
+header .interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+header a {
+    color: #7d7d7d;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+header a:hover {
+    color: #fff;
+    transform: scale(1.05);
+}
+
+header nav ul {
+    list-style: none;
+}
+
+header nav li {
+    display: inline-block;
+    padding: 0 20px;
+}
+
+/* ================================= */
+/* BOTÃO DE CONTATO */
+/* ================================= */
+
+.btn-contato button {
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #00ff08;
+    color: #000;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-contato button:hover {
+    box-shadow: 0 0 8px #00ff08;
+    transform: scale(1.05);
+}
+
+/* ================================= */
+/* BOTÃO VOLTAR AO INÍCIO */
+/* ================================= */
+
+.btn-voltar {
+    display: flex;
+    justify-content: flex-start;
+    margin: 0;
+}
+
+.btn-voltar button,
+.btn-voltar a {
+    display: inline-block;
+    padding: 10px 25px;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: #00ff08;
+    color: #000;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-voltar button:hover,
+.btn-voltar a:hover {
+    box-shadow: 0 0 12px #00ff08;
+    transform: scale(1.05);
+}
+
+/* ================================= */
+/* TÍTULOS GERAIS */
+/* ================================= */
+
+.titulo,
+.titulo-portfolio {
+    color: #fff;
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 50px;
+}
+
+.titulo span,
+.titulo-portfolio span {
+    color: #00ff08;
+}
+
+/* ================================= */
+/* REDES SOCIAIS */
+/* ================================= */
+
+.botoes-redes {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.botoes-redes a {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #00ff08;
+    border: 1px solid #00ff08;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.botoes-redes a:hover {
+    background-color: #00ff08;
+    color: #000;
+    box-shadow: 0 0 12px #00ff08;
+    transform: translateY(-5px);
+}
+
+/* ================================= */
+/* RODAPÉ */
+/* ================================= */
+
+.rodape {
+    width: 100%;
+    padding: 8px 2%;
+    background-color: #000;
+    border-top: 1px solid #252525;
+}
+
+.rodape .interface {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+/* LOGO E BOTÃO */
+
+.rodape .logo-voltar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    flex: 1 1 auto;
+}
+
+.rodape .logo img {
+    width: 70px;
+    height: auto;
+    max-height: 45px;
+    object-fit: contain;
+}
+
+/* BOTÃO VOLTAR COM SETA */
+
+.rodape .btn-voltar {
+    display: flex;
+    margin: 0;
+}
+
+.rodape .btn-voltar a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0;
+    background: transparent;
+    color: #00ff08;
+    border: none;
+    border-radius: 0;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.rodape .btn-voltar a:hover {
+    color: #fff;
+    transform: translateX(-4px);
+    box-shadow: none;
+}
+
+.rodape .btn-voltar i {
+    font-size: 16px;
+}
+
+/* REDES SOCIAIS À DIREITA */
+
+.rodape .interface > .line-footer:nth-child(2) {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: auto;
+    margin-left: auto;
+    padding: 0;
+}
+
+.rodape .botoes-redes {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 0;
+}
+
+.rodape .botoes-redes a {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #00ff08;
+    border: 1px solid #00ff08;
+    border-radius: 50%;
+    font-size: 15px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.rodape .botoes-redes a:hover {
+    background-color: #00ff08;
+    color: #000;
+    box-shadow: 0 0 12px #00ff08;
+    transform: translateY(-3px);
+}
+
+/* COPYRIGHT */
+
+.rodape .interface > .line-footer:nth-child(3) {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.rodape .line-footer p {
+    color: #777;
+    font-size: 9px;
+    font-weight: 300;
+    margin: 0;
+}
+
+/* ================================= */
+/* RESPONSIVIDADE - TABLETS */
+/* ================================= */
+
+@media screen and (max-width: 1024px) {
+
+    header nav li {
+        padding: 0 10px;
+    }
+
+    header nav a {
+        font-size: 14px;
+    }
+}
+
+/* ================================= */
+/* RESPONSIVIDADE - CELULARES */
+/* ================================= */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 25px 4%;
+    }
+
+    header .interface {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    header nav ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    header nav li {
+        padding: 5px 8px;
+    }
+
+    header nav a {
+        font-size: 13px;
+    }
+
+    .titulo,
+    .titulo-portfolio {
+        font-size: 28px;
+    }
+
+    /* RODAPÉ NO CELULAR */
+
+    .rodape {
+        padding: 8px 3%;
+    }
+
+    .rodape .interface {
+        gap: 8px;
+    }
+
+    .rodape .logo-voltar {
+        flex: 1 1 auto;
+    }
+
+    .rodape .interface > .line-footer:nth-child(2) {
+        margin-left: auto;
+        width: auto;
+    }
+
+    .rodape .botoes-redes {
+        justify-content: flex-end;
+    }
+}
+
+/* ================================= */
+/* RESPONSIVIDADE - CELULARES PEQUENOS */
+/* ================================= */
+
+@media screen and (max-width: 480px) {
+
+    header nav ul {
+        gap: 5px;
+    }
+
+    header nav li {
+        padding: 5px;
+    }
+
+    header nav a {
+        font-size: 12px;
+    }
+
+    .titulo,
+    .titulo-portfolio {
+        font-size: 25px;
+    }
+
+    .rodape {
+        padding: 8px 2%;
+    }
+
+    .rodape .logo img {
+        width: 65px;
+    }
+
+    .rodape .botoes-redes {
+        gap: 5px;
+    }
+
+    .rodape .botoes-redes a {
+        width: 29px;
+        height: 29px;
+        font-size: 14px;
+    }
+
+    .rodape .btn-voltar a {
+        font-size: 12px;
+    }
+}
+
+
+
+
+
+
+

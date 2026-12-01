@@ -1,0 +1,201 @@
+
+/* ================================= */
+/* CONFIGURAÇÕES DA PÁGINA CONVITE */
+/* ================================= */
+
+.detalhes-convite {
+    padding: 60px 4%;
+}
+
+.detalhes-convite .titulo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* ================================= */
+/* CONTEÚDO PRINCIPAL */
+/* ================================= */
+
+.conteudo-convite {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+/* ================================= */
+/* ÍCONE DO TIKTOK - LADO ESQUERDO */
+/* ================================= */
+
+.video-convite {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+}
+
+.video-convite > i {
+    font-size: 120px;
+    color: #00ff08;
+
+    transition: 0.3s;
+}
+
+.video-convite > i:hover {
+    transform: scale(1.1);
+}
+
+/* ================================= */
+/* LINK PARA ASSISTIR AO VÍDEO */
+/* ================================= */
+
+.video-convite a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    color: #00ff08;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.video-convite a i {
+    font-size: 18px;
+}
+
+.video-convite a:hover {
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* ================================= */
+/* TEXTO - LADO DIREITO */
+/* ================================= */
+
+.texto-convite {
+    flex: 1;
+}
+
+.texto-convite h3 {
+    color: #00ff08;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.texto-convite p {
+    color: #ccc;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+/* ================================= */
+/* VOLTAR AOS PROJETOS */
+/* ================================= */
+
+.detalhes-convite .btn-voltar-convite {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.detalhes-convite .btn-voltar-convite a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+
+    color: #00ff08 !important;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.detalhes-convite .btn-voltar-convite a i {
+    font-size: 18px;
+}
+
+.detalhes-convite .btn-voltar-convite a:hover {
+    color: #fff !important;
+    background: transparent !important;
+    transform: translateY(-3px);
+}
+
+/* ================================= */
+/* RESPONSIVIDADE - TABLETS */
+/* ================================= */
+
+@media screen and (max-width: 768px) {
+
+    .conteudo-convite {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .video-convite {
+        width: 100%;
+    }
+
+    .video-convite > i {
+        font-size: 100px;
+    }
+
+    .texto-convite {
+        width: 100%;
+    }
+
+    .texto-convite h3 {
+        font-size: 23px;
+        text-align: center;
+    }
+
+    .texto-convite p {
+        font-size: 15px;
+    }
+
+}
+
+/* ================================= */
+/* RESPONSIVIDADE - CELULARES */
+/* ================================= */
+
+@media screen and (max-width: 480px) {
+
+    .detalhes-convite {
+        padding: 40px 5%;
+    }
+
+    .detalhes-convite .titulo {
+        margin-bottom: 35px;
+    }
+
+    .video-convite > i {
+        font-size: 85px;
+    }
+
+    .texto-convite h3 {
+        font-size: 20px;
+    }
+
+}
+
